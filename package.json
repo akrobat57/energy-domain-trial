@@ -1,0 +1,14 @@
+{
+  "name": "meal-planner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal meal planner with target-weight calorie math and adaptive calibration",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "node scripts/serve.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
